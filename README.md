@@ -1,6 +1,6 @@
 ### Hi, I'm Kamil 👋
 
-I build and run full-stack apps end to end: the front end, the API, the database, and the Linux server, CI/CD and monitoring underneath. Before this I spent three and a half years in AppOps at First National Financial, diagnosing production issues across Azure, SQL Server, Stripe and Mailgun. That's why everything I build ships with health checks, logs and a status page.
+I build and run full-stack apps end to end: the front end, the API, the database, and the Linux server, CI/CD and monitoring underneath. Before this I spent three and a half years in AppOps, diagnosing production issues across Azure, SQL Server, Stripe and Mailgun. That's why everything I build ships with health checks, logs and a status page.
 
 Open to **full-stack, backend, SRE, DevOps and application support** roles · Mississauga, ON
 
