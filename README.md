@@ -1,29 +1,29 @@
-## Hi there 👋
-### My name is Kamil and I'm a junior software developer!
+### Hi, I'm Kamil 👋
 
-<!--
-**kamiltrela/kamiltrela** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
---->
+I build and run full-stack apps end to end: the front end, the API, the database, and the Linux server, CI/CD and monitoring underneath. Before this I spent three and a half years in AppOps at First National Financial, diagnosing production issues across Azure, SQL Server, Stripe and Mailgun. That's why everything I build ships with health checks, logs and a status page.
 
-- 🔭 I’m currently working on finding a new job
-- 🌱 I’m currently learning Python, DevOps, Linux system administration
-- 👯 I’m looking to collaborate on open source projects suitable for beginner programmers
-- ⚡ Fun fact: I'm currently reading [Dune by Frank Herbert](https://www.goodreads.com/book/show/44767458-dune)
+Open to **full-stack, backend, SRE, DevOps and application support** roles · Mississauga, ON
 
-### How to reach me
-<a href="https://www.linkedin.com/in/kamil-trela/" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="kamil-trela" height="30" width="40" /></a>
+**[kamiltrela.com](https://kamiltrela.com)** · [LinkedIn](https://www.linkedin.com/in/kamil-trela) · [CV](https://kamiltrela.com/cv.pdf)
 
-### Programming Languages and Tools 
-<a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="bash" width="40" height="40"/> </a>
-<a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a>
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a>
-<a href="https://www.w3.org/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>
-<a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a>
+### What I've built
 
-<!-- - 🤔 I’m looking for help with ... --->
-<!--- - 💬 Ask me about ... --->
-<!--- - 😄 Pronouns: ... --->
+Everything below is live and runs on one VPS that I set up and operate myself.
+
+| Project | What it shows | Stack |
+|---|---|---|
+| **[Helpdesk](https://github.com/kamiltrela/helpdesk)** · [live demo](https://helpdesk.kamiltrela.com) | Ticket queues, roles, SLA timers that pause while waiting on the customer, and a full audit log. One-click demo logins. | C#, ASP.NET Core 10, EF Core, SQLite, Angular |
+| **[Uptime monitor](https://github.com/kamiltrela/uptime-monitor)** · [live](https://status.kamiltrela.com) | Checks every service, opens and resolves incidents automatically, and shows a public status page with 90-day history. | Next.js, TypeScript, Node worker, Postgres |
+| **[Log explorer](https://github.com/kamiltrela/log-explorer)** · [live](https://logs.kamiltrela.com) | Live, full-text-searchable logs from every container on the server, with IP addresses masked before storage. | Node, Fastify, SQLite FTS5, React |
+| **[Infrastructure](https://github.com/kamiltrela/vps-infrastructure)** · [Grafana](https://grafana.kamiltrela.com) | Hardened Ubuntu server rebuilt with one Ansible command, Caddy with automatic HTTPS, and Prometheus/Grafana monitoring. | Ansible, Docker, Caddy, Prometheus, Grafana |
+| **[Portfolio](https://github.com/kamiltrela/portfolio)** · [live](https://kamiltrela.com) | Case studies for each project, with Playwright smoke tests that run before every deploy. | Next.js 16, React, TypeScript, Tailwind |
+
+Every repo deploys the same way: GitHub Actions runs the tests and builds an image, pushes it to GHCR, deploys over SSH as a restricted user, then checks the health endpoint.
+
+### Tools I use
+
+- **Languages:** TypeScript, JavaScript, C#, SQL (T-SQL, PostgreSQL, SQLite), Bash
+- **Front end:** React, Next.js, Angular, Tailwind CSS
+- **Back end:** ASP.NET Core, Node.js, Fastify, EF Core
+- **Ops:** Linux (Ubuntu), Docker, Ansible, Caddy, GitHub Actions, Prometheus, Grafana, Azure
+- **Support:** Zendesk, Intercom, Jira, Stripe, Mailgun
